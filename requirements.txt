@@ -1,0 +1,8 @@
+pipecat-ai==1.19.0
+sherpa-onnx==1.12.26
+mlx-lm==0.32.2
+fastapi==0.168.3
+python-dotenv==1.2.4
+numpy==2.5.5
+uvicorn==0.58.0
+websockets==17.4
